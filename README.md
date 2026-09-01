@@ -1,22 +1,43 @@
-## Olá, eu sou o Breno Andrade 👋
+<h1 align="center">Olá, eu sou o Breno Andrade 👋</h1>
 
-- 🔭 Atualmente estou cursando engenharia da computação 
-- 💻 Tenho estudado diversas linguagens, devido a graduação
-- 📲 Atualmente estou em um projeto utilizando flutter e dart para uma aplicação mobile
+<p align="center">
+  Estudante de Engenharia da Computação.
+</p>
 
-<picture>
-  <a href="https://github.com/Brenooryan/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=Brenooryan&theme=dracula&show_icons=true" />
+---
+
+### 🔭 Sobre mim
+
+- 🎓 Cursando **Engenharia da Computação**
+- 💻 Já estudei diversas linguagens de programação ao longo da graduação
+- 📊 Atualmente me aprofundando em **Engenharia de Dados**
+- 🌱 Sempre aprendendo algo novo na área de tecnologia
+
+---
+
+### 🛠️ Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
+
+---
+
+### 📫 Como me encontrar
+
+<p align="center">
+  <a href="mailto:breno_ryan2014@outlook.com" target="_blank">
+    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
   </a>
-  <a href="https://github.com/Brenooryan/convoychat">
-    <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Brenooryan&layout=compact&langs_count=8&card_width=320&theme=dracula" />
+  <a href="mailto:brenooryan2@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</picture>
-
-##
-
-<div>
-  <a href="mailto:breno_ryan2014@outlook.com" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
-  <a href = "mailto:brenooryan2@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/breno-fernandes1" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
-</div>
+  <a href="https://www.linkedin.com/in/breno-fernandes1" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
